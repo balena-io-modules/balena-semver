@@ -1,6 +1,6 @@
 {
   "name": "balena-semver",
-  "version": "4.1.23",
+  "version": "4.1.24",
   "description": "Balena specific semver utility methods",
   "main": "build/index.js",
   "type": "commonjs",
@@ -61,6 +61,6 @@
     "_": "test/**/*.spec.ts"
   },
   "versionist": {
-    "publishedAt": "2026-11-28T01:03:49.676Z"
+    "publishedAt": "2026-12-05T01:09:42.106Z"
   }
 }
